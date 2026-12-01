@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "TRY_JPY",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_TRYJPY_TRYJPY_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_TRYJPY_TRYJPY_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 45,
+  "first_candle": {
+    "time": 1796108340,
+    "Time": "2026-12-01T06:59:00.000000000Z",
+    "open": 3.144,
+    "high": 3.144,
+    "low": 3.144,
+    "close": 3.144,
+    "volume": 1
+  },
+  "last_candle": {
+    "time": 1796140560,
+    "Time": "2026-12-01T15:56:00.000000000Z",
+    "open": 3.15,
+    "high": 3.15,
+    "low": 3.15,
+    "close": 3.15,
+    "volume": 1
+  },
+  "csv_file": "OANDA_TRYJPY_TRYJPY_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 45,
+  "csv_first_candle": {
+    "time": 1796108340,
+    "Time": "2026-12-01T06:59:00.000000000Z",
+    "open": 3.144,
+    "high": 3.144,
+    "low": 3.144,
+    "close": 3.144,
+    "volume": 1
+  },
+  "csv_last_candle": {
+    "time": 1796140560,
+    "Time": "2026-12-01T15:56:00.000000000Z",
+    "open": 3.15,
+    "high": 3.15,
+    "low": 3.15,
+    "close": 3.15,
+    "volume": 1
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T16:21:40.000000000Z",
+  "generated_at": "2026-12-01T16:21:40.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T15:57:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
