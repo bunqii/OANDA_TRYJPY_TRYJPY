@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_TRYJPY_TRYJPY_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_TRYJPY_TRYJPY_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 849,
+  "row_count": 979,
   "first_candle": {
     "time": 1796108340,
     "Time": "2026-12-01T06:59:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 1
   },
   "last_candle": {
-    "time": 1796917260,
-    "Time": "2026-12-10T15:41:00.000000000Z",
-    "open": 3.156,
-    "high": 3.156,
-    "low": 3.155,
-    "close": 3.156,
-    "volume": 3
+    "time": 1797004800,
+    "Time": "2026-12-11T16:00:00.000000000Z",
+    "open": 3.148,
+    "high": 3.148,
+    "low": 3.147,
+    "close": 3.147,
+    "volume": 2
   },
   "csv_file": "OANDA_TRYJPY_TRYJPY_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 849,
+  "csv_row_count": 979,
   "csv_first_candle": {
     "time": 1796108340,
     "Time": "2026-12-01T06:59:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 1
   },
   "csv_last_candle": {
-    "time": 1796917260,
-    "Time": "2026-12-10T15:41:00.000000000Z",
-    "open": 3.156,
-    "high": 3.156,
-    "low": 3.155,
-    "close": 3.156,
-    "volume": 3
+    "time": 1797004800,
+    "Time": "2026-12-11T16:00:00.000000000Z",
+    "open": 3.148,
+    "high": 3.148,
+    "low": 3.147,
+    "close": 3.147,
+    "volume": 2
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-10T15:43:48.000000000Z",
-  "generated_at": "2026-12-10T15:43:48.000000000Z",
+  "verified_at": "2026-12-11T16:53:51.000000000Z",
+  "generated_at": "2026-12-11T16:53:51.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-09T12:51:00Z",
-        "to": "2026-12-10T15:42:00Z",
+        "from": "2026-12-10T15:36:00Z",
+        "to": "2026-12-11T16:01:00Z",
         "code": 200,
         "msg": "OK"
       }
